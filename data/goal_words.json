@@ -1,0 +1,15 @@
+{
+  "_about": "Words that belong to the goal (anchor), not to the definition. A claim that uses them was probably steered by the goal. Regular expressions, case ignored. c03 is left out: its anchor is itself the definition.",
+  "all": ["\\bgoals?\\b", "\\banchor"],
+  "c01": ["calculator", "\\bpupils?\\b"],
+  "c02": ["\\border(s|ed|ing)?\\b", "\\bprinters?\\b"],
+  "c04": ["\\breleases?\\b"],
+  "c05": ["\\btrust", "\\bgreen\\b"],
+  "c06": ["\\breleases?\\b", "known cause"],
+  "c07": ["\\buntested\\b", "\\bhid(e|es|den|ing)\\b"],
+  "c08": ["any single copy", "any one copy"],
+  "c09": ["\\bplans?\\b"],
+  "c10": ["answerable", "undone"],
+  "c11": ["\\bevidence\\b", "\\bhir(e|es|ed|ing)\\b"],
+  "c12": ["stock list"]
+}

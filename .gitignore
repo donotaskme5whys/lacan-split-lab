@@ -4,3 +4,4 @@ __pycache__/
 runs/
 human.jsonl
 .DS_Store
+.ruff_cache

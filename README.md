@@ -66,7 +66,7 @@ In CI (example for a Jenkins stage, not tested on a real Jenkins):
 
 ```groovy
 stage('lacan_split') {
-    environment { OPENAI_BASE_URL = 'http://local-llm-url/v1'; OPENAI_API_KEY = 'local-llm-model' }
+    environment { OPENAI_BASE_URL = 'http://local-llm-url/v1'; OPENAI_API_KEY = 'local-llm' }
     steps {
         sh 'rm -rf runs'
         sh 'curl -fsS $OPENAI_BASE_URL/models'
